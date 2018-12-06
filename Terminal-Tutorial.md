@@ -6,11 +6,11 @@ As a heads up I'd thought I'd mention that whenever I talk about directories I m
 
 ## Useful Commands
 * $: **ls** %list everything in the current directory (if you're ever lost type this is)
-* $: **cd foldername/ ** %this will allow you to move (or change directory) into any folder in your current directory
-* $: **cd .. ** %this will move you up one level of directories
-* $: **cd ** %this will move you all the way out to the highest level directory you have access too
-* $: **mkdir foldername** %this makes a new folder in your current directory
-* $: **rm -rf foldername** %this will forcibly delete whatever folder you specify
-* $: **open foldername** %this will open whatever folder in the file browser
-* $: **open .** %this will open whatever folder you are currently in, in the file browser
+* $: **cd** **foldername/** %this will allow you to move (or change directory) into any folder in your current directory
+* $: **cd** **..** %this will move you up one level of directories
+* $: **cd** %this will move you all the way out to the highest level directory you have access too
+* $: **mkdir** **foldername** %this makes a new folder in your current directory
+* $: **rm** **-rf** **foldername** %this will forcibly delete whatever folder you specify
+* $: **open** **foldername** %this will open whatever folder in the file browser
+* $: **open** **.** %this will open whatever folder you are currently in, in the file browser
 
