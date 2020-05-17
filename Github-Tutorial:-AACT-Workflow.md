@@ -1,5 +1,5 @@
 The general AACT workflow is summarized in the figure below. 
-![]()
+![](https://github.com/AA-CubeSat-Team/getting-started/blob/master/wiki_figures/git_workflow.png)
 
 The basic steps are listed out below
 
