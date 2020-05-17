@@ -26,12 +26,16 @@ Branches are a way to make a working copy and backup copy of your project. To "m
 4. To delete the branch called "branch_name":
   * `$ git branch -d branch_name
 
-> AACT practice is to name your branches with your name in it. For example, if I make a branch to copy the `master` branch, I would call it `master_taylor`. This lets us easily keep track of who created (and is likely working on) that particular branch
+> AACT practice is to name your branches with your name in it. For example, if I make a branch to copy the `develop` branch, I would call it `develop_taylor`. This lets us easily keep track of who created (and is likely working on) that particular branch
 
 ## Master and Develop Branches
 By default, Github creates a single "master" branch when a new repository is created. AACT practice is to use this Master branch for flight-ready code, or any major code releases (like for flatsat, engineering units, etc.). A "develop" branch should be created **at the remote level** and set to the default branch to facilitate the day-to-day stuff. 
 
-To do this on github, 
+To do this on github, you can create a new branch called develop from the front web page. For our example, this is `https://github.com/AA-CubeSat-Team/soci_eps`. On the front page, click the "Branch" drop down menu and create a new branch called "develop". See the figure below.
+![](https://github.com/AA-CubeSat-Team/getting-started/blob/master/develop_branch.png)
+
+To set your default branch to be develop, go to `Settings->Branches` and edit the Default Branch to be the newly created "develop" branch. See the figure below
+![](https://github.com/AA-CubeSat-Team/getting-started/blob/master/default_branch.png)
 
 # Commiting Your Changes
 Once you have cloned a repository, made a new branch in your name, and made changes to some files locally, you will need to "commit" those changes in order to save them. Even when you commit, others cannot yet see your changes. The commit work flow looks like this:
@@ -58,8 +62,21 @@ Pushing your code means to update the "global" copy of the repository's files wi
 > AACT practice is to **never** push code directly to a repositories "master" or "develop" branches -- those will be reserved for flight-ready code and/or code that has been reviewed by other members of the team.
 
 # Pulling
-If somebody has made changes to a repository, or more specifically a branch of that repository. They don't automatically show up on your machine. In order to see the changes locally that someone has pushed to the online repository you have to pull them onto your machine. This one is straight forward:
+If somebody has made changes to a repository, or more specifically to a branch of that repository, they don't automatically show up on your machine. In order to see the changes locally that someone has pushed to the remote repository, you have to "pull" them onto your machine. This is fairly straightforward:
 
-1. `$ git status` shows how far behind you are and if there are conflicts
-2. `$ git pull` pull changes 
+1. `$ git status` shows how far behind you are (it will print the # of commits that you are behind on your current branch)
+2. `$ git pull` pulls the changes from the remote copy into your local copy
+
+# Pull Requests
+This is the final step in the process to get your software merged into either the "develop" or "master" branch. This should only be done when a **feature is fully complete, unit tested, and/or debugged as best as possible**. Please try to avoid opening pull requests for software that we know is either incomplete or contains bugs. 
+
+Once you've committed and pushed some changes to a remote copy of your working branch, go to the repository's webpage on Github to open a pull request. Click on the "Pull requests" tab, and then "New pull request". Choose the target branch (usually "develop") and the to-be-merged branch (your working branch) See the figure below.
+![](https://github.com/AA-CubeSat-Team/getting-started/blob/master/pull_requests.png)
+
+Make sure to clearly describe the features that you are asking to be merged. If applicable, also indicate where someone can find a unit test of the software you're adding as part of this pull request. Don't be afraid to make a list and be descriptive. Lastly, tag someone from your subsystem as a reviewer -- they will pull your files, run your tests, read your code, or do whatever review is appropriate, prior to approving your pull request. See the figure below for an example of what a pull request looks like _before_ it is merged. 
+
+>It is important that someone else looks over your code before it gets merged, this helps us catch bugs as early as possible, and you'll find is a standard industry practice, so get used to it!
+
+![](https://github.com/AA-CubeSat-Team/getting-started/blob/master/pull_request_example.png)
+
 
